@@ -1,2 +1,2 @@
 python-telegram-bot==22.8
-ccxt==45.5.93
+ccxt
